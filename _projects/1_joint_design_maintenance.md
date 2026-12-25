@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Joint pavement design & maintenance with pre-trained RL
+title: Joint pavement design & maintenance with RL
 description: One deep RL agent that designs and maintains pavements across many projects, with MIT CSHub.
 importance: 1
 category: research
